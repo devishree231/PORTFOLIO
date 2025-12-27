@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #0b1120;
+    color: #f9fafb;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+nav a {
+    margin-left: 24px;
+    text-decoration: none;
+    color: #f9fafb;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+/* HERO */
+.hero {
+    height: 85vh;
+    background: #111827;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 46px;
+}
+
+.hero span {
+    color: #2563eb;
+}
+
+.hero p {
+    margin-top: 10px;
+    color: #9ca3af;
+}
+
+/* SECTIONS */
+.about, .content, .education, .projects, .certifications {
+    padding: 80px 12%;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* ABOUT */
+.about p {
+    color: #9ca3af;
+    line-height: 1.8;
+    margin-bottom: 14px;
+}
+
+/* ICON GRID */
+.icon-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+}
+
+.icon-box {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.icon-box i {
+    font-size: 44px;
+    color: #ffffff;
+    margin-bottom: 12px;
+    transition: color 0.3s;
+}
+
+.icon-box p {
+    color: #9ca3af;
+}
+
+.icon-box:hover {
+    transform: translateY(-8px);
+}
+
+.icon-box:hover i {
+    color: #2563eb;
+}
+
+/* EDUCATION */
+.edu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.edu-card {
+    background: #111827;
+    border: 1px solid #1f2933;
+    padding: 30px;
+    transition: transform 0.3s, border 0.3s;
+}
+
+.edu-card:hover {
+    transform: translateY(-6px);
+    border-color: #2563eb;
+}
+
+.edu-card h4 {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.edu-card span {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+/* PROJECTS */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.project-card {
+    background: #111827;
+    border: 1px solid #1f2933;
+    transition: transform 0.3s, border 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #2563eb;
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-content p {
+    color: #9ca3af;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+.project-content span {
+    font-size: 13px;
+    color: #2563eb;
+}
+
+/* CERTIFICATIONS */
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.cert-card {
+    background: #111827;
+    border: 1px solid #1f2933;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s, border 0.3s;
+}
+
+.cert-card i {
+    font-size: 42px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.cert-card h4 {
+    margin-bottom: 6px;
+}
+
+.cert-card p {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.cert-card span {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.cert-card:hover {
+    transform: translateY(-6px);
+    border-color: #2563eb;
+}
